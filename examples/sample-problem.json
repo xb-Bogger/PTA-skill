@@ -1,0 +1,34 @@
+{
+  "title": "比较大小",
+  "difficulty": 2,
+  "description": "输入三个整数 $a, b, c$，比较它们的大小，并按照指定顺序输出。\n\n输出顺序为：**次小值、最大值、最小值**（若存在相等的数，按升序排列后的第 2 个、第 3 个、第 1 个数依次输出）。\n\n### 输入格式:\n\n输入一行，包含三个整数 $a, b, c$，以空格分隔（$-10^9 \\le a, b, c \\le 10^9$）。\n\n### 输出格式:\n\n输出一行三个整数，依次为次小值、最大值、最小值，相邻两个数之间以一个空格分隔。\n\n### 输入样例:\n\n```in\n1 2 3\n```\n\n### 输出样例:\n\n```out\n2 3 1\n```\n",
+  "knowledgePointPaths": [
+    {
+      "knowledgePoints": [
+        { "id": "63", "name": "C程序设计", "isLeaf": false, "enName": "C Programming" },
+        { "id": "64", "name": "基本数据类型与表达式", "isLeaf": false, "enName": "" },
+        { "id": "65", "name": "表达式", "isLeaf": true, "enName": "" }
+      ]
+    }
+  ],
+  "timeLimit": 400,
+  "memoryLimit": 65536,
+  "codeSizeLimit": 16,
+  "stackSizeLimit": 8192,
+  "exampleTestDatas": [
+    {
+      "name": "",
+      "input": "1 2 3\n",
+      "output": "2 3 1\n"
+    }
+  ],
+  "answer": "#include <stdio.h>\n\nint main() {\n    int a, b, c, t;\n    scanf(\"%d %d %d\", &a, &b, &c);\n    if (a > b) { t = a; a = b; b = t; }\n    if (a > c) { t = a; a = c; c = t; }\n    if (b > c) { t = b; b = c; c = t; }\n    printf(\"%d %d %d\\n\", b, c, a);\n    return 0;\n}\n",
+  "answerCompiler": "GCC",
+  "testCases": [
+    { "name": "1", "input": "1 2 3\n", "output": "2 3 1", "score": 5, "hint": "正序输入基础测试", "isPublic": true, "showHint": false },
+    { "name": "2", "input": "9 5 2\n", "output": "5 9 2", "score": 5, "hint": "逆序输入基础测试", "isPublic": true, "showHint": false },
+    { "name": "3", "input": "-10 0 -3\n", "output": "-3 0 -10", "score": 5, "hint": "包含负数与零", "isPublic": true, "showHint": false },
+    { "name": "4", "input": "7 4 7\n", "output": "7 7 4", "score": 5, "hint": "存在相等的数", "isPublic": true, "showHint": false },
+    { "name": "5", "input": "1000000000 -1000000000 0\n", "output": "0 1000000000 -1000000000", "score": 5, "hint": "极端边界大整数", "isPublic": true, "showHint": false }
+  ]
+}

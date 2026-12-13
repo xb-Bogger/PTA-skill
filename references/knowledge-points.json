@@ -1,0 +1,38 @@
+{
+  "note": "PTA 常用 C 程序设计知识点路径速查表。更多子知识点可用 `node scripts/upload.mjs --list-kp <parentId>` 在线查询。",
+  "root": {
+    "id": "63",
+    "name": "C程序设计",
+    "enName": "C Programming"
+  },
+  "categories": [
+    { "id": "64", "name": "基本数据类型与表达式" },
+    { "id": "67", "name": "分支控制" },
+    { "id": "70", "name": "循环控制" },
+    { "id": "74", "name": "函数与程序结构" },
+    { "id": "78", "name": "数组" },
+    { "id": "82", "name": "指针与结构" },
+    { "id": "86", "name": "文件" },
+    { "id": "89", "name": "其他" }
+  ],
+  "verifiedLeafPaths": {
+    "表达式": [
+      {
+        "knowledgePoints": [
+          { "id": "63", "name": "C程序设计", "isLeaf": false, "enName": "C Programming" },
+          { "id": "64", "name": "基本数据类型与表达式", "isLeaf": false, "enName": "" },
+          { "id": "65", "name": "表达式", "isLeaf": true, "enName": "" }
+        ]
+      }
+    ],
+    "二维数组": [
+      {
+        "knowledgePoints": [
+          { "id": "63", "name": "C程序设计", "isLeaf": false, "enName": "C Programming" },
+          { "id": "78", "name": "数组", "isLeaf": false, "enName": "" },
+          { "id": "81", "name": "二维数组", "isLeaf": true, "enName": "" }
+        ]
+      }
+    ]
+  }
+}
